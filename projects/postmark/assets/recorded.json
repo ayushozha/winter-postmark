@@ -1,0 +1,23 @@
+{
+  "instance": "postmark-L-0042-15b5abdf",
+  "workflow": "postmark",
+  "started": "2026-12-27T12:43:17.043210",
+  "completed": "2026-12-27T12:43:17.549558",
+  "status": "COMPLETED",
+  "input": {
+    "letterId": "L-0042",
+    "child": "Ada",
+    "text": "Dear Santa, I would like a Bicycle, a Chemistry Set and a puppy. Love, Ada"
+  },
+  "output": {
+    "child": "Ada",
+    "letterId": "L-0042",
+    "wishes": [
+      "BIK",
+      "CHM",
+      "PUP"
+    ],
+    "niceScore": 92,
+    "giftCode": "GIFT-BIK-0042"
+  }
+}
