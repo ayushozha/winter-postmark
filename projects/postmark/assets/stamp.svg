@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="190" viewBox="0 0 168 190">
+<defs>
+<pattern id="horizontal" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" r="3.5"/></pattern>
+<pattern id="vertical" width="12" height="12" patternUnits="userSpaceOnUse"><circle cy="6" r="3.5"/></pattern>
+<mask id="m"><path fill="white" d="M0 0H168V190H0Z"/><path fill="url(#horizontal)" d="M0 0H168V190H0Z" transform="scale(1 1.013)"/>
+</mask>
+<mask id="border"><path fill="white" d="M0 0H168V190H0Z"/><path fill="url(#horizontal)" d="M0 0H168V4H0zM0 188H168V190H0z"/><path fill="url(#vertical)" d="M0 0H4V190H0zM164 0H168V190H164z"/></mask>
+<pattern id="sky" width="8" height="2.6" patternUnits="userSpaceOnUse"><path d="M0 0h8" stroke="#e4e1cb" stroke-width="1.2"/></pattern>
+<pattern id="snow" width="5" height="3" patternTransform="rotate(-44)" patternUnits="userSpaceOnUse"><path d="M0 0h5" stroke="#19365a" stroke-width="2"/></pattern>
+<path id="fir" d="M0 0l-5 12 3-1-6 12 4-2-7 14 5-3-8 15 12-3v7h4v-7l12 3-8-15 5 3-7-14 4 2-6-12 3 1Z"/>
+</defs>
+<g mask="url(#border)">
+<rect width="168" height="190" fill="#fff8dd"/>
+<rect x="10" y="10" width="148" height="170" fill="#173c68"/>
+<g fill="#fff8dd" font-family="Georgia,serif" font-weight="bold" text-anchor="middle">
+<text x="84" y="30" font-size="16" letter-spacing="1.1">NORTH POLE</text>
+<path fill="url(#sky)" d="M14 37H154V144H14Z"/>
+<circle cx="121" cy="63" r="16"/>
+<path d="M14 100L45 70 53 76 83 48 95 66 104 69 134 101 154 84V156H14Z"/>
+<path fill="url(#snow)" d="M14 100L45 70 39 88 51 84 30 105 83 48 67 91 81 85 70 106 96 75 95 102 104 93 132 113 154 84V127L99 111 42 142H14Z"/>
+<path fill="#173c68" d="M14 117L43 82 35 98 55 87 83 48 72 77 83 69 63 95 74 88 44 121 83 97 77 109 100 93 124 112 154 90V109L84 132 55 151 14 156Z"/>
+<path fill="url(#snow)" d="M14 151L88 130 132 119 154 115V156H14Z"/>
+<g fill="#173c68"><use href="#fir" x="30" y="103"/><use href="#fir" transform="translate(47 112) scale(.75)"/><use href="#fir" transform="translate(61 120) scale(.7)"/><use href="#fir" transform="translate(140 102) scale(.94)"/><use href="#fir" transform="translate(126 116) scale(.78)"/></g>
+<path fill="none" stroke="#fff8dd" d="M16 168H59M109 168H152M14 36H154"/>
+<text x="84" y="174" font-size="17">10¢</text></g></g></svg>

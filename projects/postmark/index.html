@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Postmark · Reading Room Two</title>
+<link rel="stylesheet" href="station.css">
+<script type="module" src="desk.mjs"></script>
+</head>
+<body>
+<header>
+ <div class="brand"><svg viewBox="0 0 93 43" aria-hidden="true"><g stroke="currentColor" stroke-width="2.5" fill="none" transform="translate(0 8) skewY(-5)"><path d="M1 13H35M15 21H33M18 5H50"/><path d="M37 5H89L82 37H30Z" fill="#fffaf1"/><path d="M30 37L54 17L82 37"/><path d="M37 5H89L59 23Z" fill="#ca362b"/></g></svg>Postmark</div>
+ <nav aria-label="Letter mode"><button type="button" id="saved" aria-pressed="true">Saved run</button><button type="button" id="sandbox" aria-pressed="false">Try a letter</button></nav>
+ <a href="watch.html" class="play"><span aria-hidden="true">▶</span> Play film</a>
+</header>
+<main>
+ <section id="banner">
+  <div><div class="label">North Pole Station <i>/</i> Reading Room Two</div>
+  <h1 id="title">Letter L-0042</h1></div>
+  <div class="actions"><span id="state" class="label" role="status">Opening…</span>
+   <button id="saveJSON" class="outline" disabled><svg viewBox="0 0 22 22" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M11 1v13m-5-5 5 5 5-5M2 13v6h18v-6"/></svg>Download JSON</button>
+  </div>
+ </section>
+ <div class="desk">
+  <article id="envelope" aria-label="Saved input letter">
+   <div class="page">
+    <div class="stampzone" aria-hidden="true">
+    <svg class="cancel" viewBox="0 0 270 158"><defs><path d="M22 80a57 57 0 0 1 114 0" id="top"/><path d="M14 80a65 65 0 0 0 130 0" id="bottom"/></defs><g opacity=".9" fill="none" stroke="currentColor" stroke-width="2">
+    <circle cx="79" cy="79" r="76"/><circle cx="79" cy="79" r="49"/>
+    <path id="wave" d="M154 51c38 11 54-26 111-8M154 66c38 11 54-26 111-8M154 81c38 11 54-26 111-8M154 96c38 11 54-26 111-8M154 111c38 11 54-26 111-8"/></g>
+    <g text-anchor="middle" fill="currentColor" font-size="16" letter-spacing="3"><text><textPath href="#top" startOffset="50%">NORTH POLE</textPath></text><text><textPath href="#bottom" startOffset="50%">STATION</textPath></text><text x="79" y="75" letter-spacing="1">DEC 27</text><text x="79" y="98" letter-spacing="2">2026</text></g></svg>
+    <img src="assets/stamp.svg" alt="" width="146" height="170">
+    </div>
+    <div id="letter"></div>
+    <span class="source label">Original input &nbsp; / &nbsp; Dapr Workflow</span>
+   </div>
+  </article>
+  <form id="edit" hidden>
+   <h2>Write a test letter</h2><p>Try the rules in your browser. This simulation leaves the saved Dapr run unchanged.</p>
+   <div class="pair">
+   <label>Sender<select id="child"><option>Ada</option><option>Bo</option><option>Cy</option></select></label>
+   <label>Letter ID<input id="number" required maxlength="10" value="L-0042" spellcheck="false"></label>
+   </div>
+   <label>Wishes<textarea id="words" maxlength="420" required rows="4">A puppy first, then a Bicycle and a Chemistry Set.</textarea></label>
+   <div class="matches" aria-label="Add catalogue items"></div>
+   <p id="feedback" role="alert"></p><button id="process" class="ink">Sort letter <span>→</span></button>
+  </form>
+  <section class="route" aria-label="Sorting steps">
+   <ol>
+    <li><div><h2>Read the wishes</h2>
+     <div id="tags"></div><p id="rule">Catalogue order sets the priority.</p></div></li>
+    <li><div><h2>Check the score</h2>
+     <div class="score"><strong id="score"></strong><span>/ 100</span> <small id="who"></small></div>
+     <div class="track" aria-hidden="true"><div id="bar"></div></div><div class="cutoff">70 to qualify</div></div></li>
+    <li><div><h2>Assign the gift</h2>
+     <div class="ticket"><div class="stub"><div><span class="label" id="result">Gift code</span><strong id="code"></strong></div>
+     <div id="machine"><svg id="barcode" aria-hidden="true"><path></path></svg><span id="digits"></span></div></div></div>
+    </div></li>
+   </ol>
+   <div class="bottom"><span id="run"></span><button id="history">View event history <span>→</span></button></div>
+  </section>
+ </div>
+ <footer><span id="details"></span><a href="https://github.com/ayushozha/advent-of-workflow/tree/main/challenge-01">Workflow source ↗</a></footer>
+</main>
+<dialog id="evidence" aria-labelledby="history-heading"><header><h2 id="history-heading">Event history</h2><a href="assets/event-history.png" target="_blank" rel="noopener">Full image ↗</a><button id="close" aria-label="Close history">✕</button></header>
+ <p id="runLabel"></p>
+ <img src="assets/event-history.png" alt="Dapr Dev Dashboard. Twelve events. Extract wishes, check nice list and assign gift each completed once in that order.">
+</dialog>
+</body></html>

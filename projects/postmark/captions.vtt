@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:00.340 --> 00:00:05.840
+A letter lands at North Pole Station. Halfway through sorting, the old machine jams.
+
+00:00:06.190 --> 00:00:11.700
+How do you know which wishes made it through? Postmark leaves a record at every handoff.
+
+00:00:12.060 --> 00:00:17.710
+Here is Ada's letter. Three separate activities run in order, using Dapr Workflow.
+
+00:00:18.060 --> 00:00:23.940
+First, the reader checks the catalogue. A bicycle, a chemistry set, and a puppy.
+
+00:00:24.300 --> 00:00:29.360
+The second activity carries those choices forward and looks up Ada's score. Ninety two.
+
+00:00:29.780 --> 00:00:35.860
+That clears the threshold of seventy. The last activity assigns the first match and keeps the leading zeroes.
+
+00:00:36.200 --> 00:00:41.930
+Open the actual event history. Each activity was scheduled once, and finished before the next one began.
+
+00:00:42.290 --> 00:00:48.100
+Now try a local simulation. Put the puppy first in the letter. The bicycle still wins, because catalogue order counts.
+
+00:00:48.460 --> 00:00:53.280
+Change the sender to Bo. Same wishes, lower score, different result.
+
+00:00:53.690 --> 00:00:57.560
+Postmark. From one letter to one traceable decision.
